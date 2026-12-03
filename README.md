@@ -104,20 +104,6 @@ pip install -r requirements.txt
 python main.py
 ```
 
-### 方法二：Windows 本地打包
-
-项目提供 `build.bat`，可在安装了 Python 的 Windows 环境中执行 PyInstaller 打包。
-
-双击 `build.bat`，完成依赖安装和程序构建后，可在以下目录找到生成的程序：
-
-```text
-build/
-└── DocumentAnonymizer/
-    ├── DocumentAnonymizer.exe
-    └── 运行依赖文件
-```
-
-注意：当前独立打包版本仍需在不同 Windows 环境中进行兼容性验证，暂不保证所有未安装 Python 的电脑均可直接运行。
 
 ## 使用限制与注意事项
 
